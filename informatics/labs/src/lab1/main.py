@@ -1,6 +1,9 @@
 def convert_number(n):
-    return bin(n)[2:], oct(n)[2:], hex(n)[2:].upper()
+    sign = "-" if n < 0 else ""
+    n = abs(n)
+    return sign + bin(n)[2:], sign + oct(n)[2:], sign + hex(n)[2:].upper()
 
-num = int(input("Введите целое число: "))
-b, o, h = convert_number(num)
-print(f"2-ичная: {b}, 8-ричная: {o}, 16-ричная: {h}")
+if __name__ == "__main__":
+    num = int(input("Введите целое число: "))
+    b, o, h = convert_number(num)
+    print(f"2-ичная: {b} | 8-ричная: {o} | 16-ричная: {h}")
