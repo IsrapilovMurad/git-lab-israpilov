@@ -1,5 +1,10 @@
-print("A B | AND | OR | XOR | IMP")
-for a in:
-    for b in:
-        imp = int((not a) or b)
-        print(f"{a} {b} |  {a and b}  | {a or b}  | {a ^ b}  |  {imp}")
+def print_truth_table():
+    print("A | B | AND | OR | XOR | A -> B")
+    print("-" * 31)
+    for a in:
+        for b in:
+            imp = int((not a) or b)
+            print(f"{a} | {b} |  {a and b}  | {a or b}  |  {a ^ b}  |   {imp}")
+
+if __name__ == "__main__":
+    print_truth_table()
