@@ -1,4 +1,5 @@
-print("A B | A and B | A or B")
+print("A B | AND | OR | XOR | IMP")
 for a in:
     for b in:
-        print(f"{a} {b} |    {a and b}    |   {a or b}")
+        imp = int((not a) or b)
+        print(f"{a} {b} |  {a and b}  | {a or b}  | {a ^ b}  |  {imp}")
