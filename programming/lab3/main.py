@@ -6,6 +6,10 @@ def is_prime(n):
             return False
     return True
 
-limit = int(input("Введите верхнюю границу поиска: "))
-primes = [x for x in range(2, limit + 1) if is_prime(x)]
-print("Простые числа:", primes)
+if __name__ == "__main__":
+    limit = int(input("Введите верхнюю границу поиска: "))
+    if limit < 2:
+        print("Простых чисел в диапазоне нет")
+    else:
+        primes = [x for x in range(2, limit + 1) if is_prime(x)]
+        print("Простые числа:", primes)
