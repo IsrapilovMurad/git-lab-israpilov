@@ -9,3 +9,7 @@
 * `programming/` — лабораторные работы по программированию
 * `certificates/` — сертификаты о прохождении онлайн-курсов
 * `docs/` — страница-визитка для GitHub Pages
+
+## Пройденные курсы
+1. [Основы Git и GitHub (Stepik)](certificates/course-1.pdf)
+2. [Система контроля версий. Git/Gitlab (Stepik)](certificates/course-2.png)
